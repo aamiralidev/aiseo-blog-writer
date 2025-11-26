@@ -1,0 +1,29 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Environment & Configuration
+python-dotenv==1.0.0
+
+# HTTP Client
+httpx==0.26.0
+
+# LLM Providers
+openai==1.10.0
+
+# Data Processing
+beautifulsoup4==4.14.2
+trafilatura==2.0.0
+
+# Background Tasks & Caching
+celery==5.3.4
+redis==5.0.1
+kombu==5.3.4
+
+# Optional: For better Redis performance
+hiredis==2.3.2
+
+# SEO Analysis
+seokar==0.1.2
