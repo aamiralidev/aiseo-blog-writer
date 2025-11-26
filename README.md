@@ -96,6 +96,7 @@ Required environment variables:
 
 - `SERPAPI_KEY`: Your SerpAPI key (get from https://serpapi.com)
 - `OPENAI_API_KEY`: Your OpenAI API key (get from https://platform.openai.com)
+- `REDIS_HOST`: Your redis instance url. Default is localhost. 
 
 Optional configuration (see `.env.example` for defaults):
 - LLM settings (provider, model, temperatures)

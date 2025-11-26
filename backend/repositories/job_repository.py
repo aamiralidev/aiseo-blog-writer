@@ -158,6 +158,7 @@ class JobRepository:
             List of job records
         """
         try:
+            print("trying to list jobs from redis")
             # Get job IDs from sorted set (newest first)
             job_ids = self.redis_client.zrevrange(
                 self._jobs_list_key(),

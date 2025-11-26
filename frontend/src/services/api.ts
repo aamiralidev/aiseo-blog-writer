@@ -14,7 +14,7 @@ import type {
 class APIClient {
   private client: AxiosInstance;
 
-  constructor(baseURL: string = '/api') {
+  constructor(baseURL: string = 'http://localhost:8000') {
     this.client = axios.create({
       baseURL,
       headers: {
@@ -91,5 +91,5 @@ class APIClient {
   }
 }
 
-export const apiClient = new APIClient();
+export const apiClient = new APIClient(import.meta.env.VITE_API_URL);
 export default apiClient;

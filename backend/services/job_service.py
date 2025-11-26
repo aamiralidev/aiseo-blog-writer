@@ -380,6 +380,7 @@ class JobService:
         Returns:
             Job list response
         """
+        print("job service is about ot list jobs")
         offset = (page - 1) * page_size
         jobs = self.job_repo.list_jobs(offset, page_size, status_filter)
         

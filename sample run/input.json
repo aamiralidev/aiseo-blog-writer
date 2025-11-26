@@ -1,0 +1,10 @@
+{
+  "topic": "ChatGPT vs Claude vs Gemini",
+  "gen": {
+    "tone": "emotional",
+    "style": "essay",
+    "intent": "educate",
+    "readability": "medium",
+    "voice": "second_person"
+  }
+}

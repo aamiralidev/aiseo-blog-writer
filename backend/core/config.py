@@ -48,7 +48,7 @@ class Settings(BaseSettings):
     LOG_LEVEL: str = Field(default="INFO", description="Logging level")
     
     # Redis Configuration (for Celery)
-    REDIS_HOST: str = Field(default="172.16.19.75", description="Redis host")
+    REDIS_HOST: str = Field(default="localhost", description="Redis host")
     REDIS_PORT: int = Field(default=6379, description="Redis port")
     REDIS_DB: int = Field(default=0, description="Redis database number")
     REDIS_PASSWORD: Optional[str] = Field(default=None, description="Redis password (if required)")

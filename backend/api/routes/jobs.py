@@ -263,6 +263,7 @@ async def list_jobs(
     Returns:
         List of jobs
     """
+    print("CAlling job service")
     return job_service.list_jobs(page, page_size, status)
 
 
